@@ -4,4 +4,4 @@ BroBearMC Minecraft sunucusunun doku paketi. Sunucu bu dosyayi oyunculara kendis
 
 Baska modlardan alinan suslemelerin lisans notlari zip icindeki LISANS_*.txt dosyalarindadir.
 
-Surum: 0.12.42
+Surum: 0.12.45
